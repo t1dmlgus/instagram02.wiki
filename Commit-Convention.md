@@ -4,7 +4,7 @@
 기본적으로 [Udacity Git Commit Message Style Guide](https://udacity.github.io/git-styleguide) 을 준수합니다.
 
 
-#### 메시지 구조
+#### 커밋 메시지 구조
 ```
 type: Subject
 
