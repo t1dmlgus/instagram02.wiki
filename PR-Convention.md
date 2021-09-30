@@ -1,7 +1,4 @@
-PR 컨벤션
-----
-
-기본적으로 [깃헙블로그-How to write the perfect pull request](https://github.blog/2015-01-21-how-to-write-the-perfect-pull-request/) 을 참조하였습니다.
+<br>
 
 ## Issues 
 
@@ -30,6 +27,7 @@ Detail
 
 <br>
 <br>
+
 
 ## Pull request
 
@@ -77,8 +75,7 @@ Type : Title[ISSUE-Number]
 - 짧은 답변이라도 어조를 명확히 하며, 이모지를 사용할 수 있도록 한다.
 
 ### 참고
-
-- [PR 작성하는 법](https://github.blog/2015-01-21-how-to-write-the-perfect-pull-request),
+- [How to write the perfect pull request](https://github.blog/2015-01-21-how-to-write-the-perfect-pull-request),
 - [Introducing draft pull requests](https://github.blog/2019-02-14-introducing-draft-pull-requests/)
 - [헤이딜러 개발팀 모두가 행복한 개발/PR관리 방법 7가지](https://medium.com/prnd/%ED%97%A4%EC%9D%B4%EB%94%9C%EB%9F%AC-%EA%B0%9C%EB%B0%9C%ED%8C%80-%EB%AA%A8%EB%91%90%EA%B0%80-%ED%96%89%EB%B3%B5%ED%95%9C-%EA%B0%9C%EB%B0%9C-pr%EA%B4%80%EB%A6%AC-%EB%B0%A9%EB%B2%95-7%EA%B0%80%EC%A7%80-1d4cd5d091f0)
 - [PR 컨벤션 (PR Convention) · routinder/routinder_front Wiki · GitHub](https://github-wiki-see.page/m/routinder/routinder_front/wiki/PR-%EC%BB%A8%EB%B2%A4%EC%85%98-(PR-Convention))
