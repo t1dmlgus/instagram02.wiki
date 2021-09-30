@@ -3,7 +3,7 @@
 ### 코딩 컨벤션
 
 - [Commit Convention](https://github.com/t1dmlgus/instagram02/wiki/Commit-Convention)
-
+- [PR Convention](https://github.com/t1dmlgus/instagram02/wiki/PR-Convention)
 ### 기술문서
 
 
