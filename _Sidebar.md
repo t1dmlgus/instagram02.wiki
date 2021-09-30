@@ -2,7 +2,7 @@
 
 ### 컨벤션
 
-- [CommitConvention](https://github.com/t1dmlgus/instagram02/wiki/Commit-Convention)
+- [Commit Convention](https://github.com/t1dmlgus/instagram02/wiki/Commit-Convention)
 
 ### 기술문서
 
