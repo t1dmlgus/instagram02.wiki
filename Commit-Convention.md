@@ -4,7 +4,7 @@
 기본적으로 [Udacity Git Commit Message Style Guide](https://udacity.github.io/git-styleguide) 을 준수합니다.
 
 
-#### 커밋 메시지 구조
+### 커밋 메시지 구조
 ```
 type: Subject
 
@@ -29,7 +29,7 @@ footer
 - 길이는 50자 이하로 작성한다.
 - 첫 글자는 대문자로 작성한다.
 - 끝에는 마침표를 붙이지 않는다.
-- 무엇을 했는지보다 명령형을 사용하여 커밋한다.
+- 명령형을 사용하여 커밋한다.
 
 
 #### Body
@@ -43,3 +43,9 @@ footer
 
 - footer 작성은 선택사항이다.
 - issue tracker ID를 명시한다.
+
+#### 자주쓰는 동사
+
+ - 추가(Add)
+ - 수정(Update),
+ - 삭제(Delete)
