@@ -9,5 +9,5 @@
 - [도메인 모델](https://github.com/t1dmlgus/instagram02/wiki/도메인-모델)
 - [ERD](https://github.com/t1dmlgus/instagram02/wiki/ERD)
 
-http://localhost:63342/instagram02/build/docs/asciidoc/instar_API.html?_ijt=gr100ac41smuha14ueletoi4kc
+- [백엔드 API](http://ec2-3-36-197-4.ap-northeast-2.compute.amazonaws.com:8080/docs/instar_API.html)
 #### 
