@@ -6,7 +6,8 @@
 - [PR Convention](https://github.com/t1dmlgus/instagram02/wiki/PR-Convention)
 ### 기술문서
 
--[도메인 모델](https://github.com/t1dmlgus/instagram02/wiki/도메인-모델)
+- [도메인 모델](https://github.com/t1dmlgus/instagram02/wiki/도메인-모델)
+- [ERD](https://github.com/t1dmlgus/instagram02/wiki/ERD)
 
 
 #### 
